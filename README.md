@@ -2,6 +2,8 @@
 
 (사)친환경축산협회 방목생태축산 교육 및 토론회 사례발표 화면. aT센터 3층 세계로룸, 11:10~12:00.
 
+- 발표 화면: https://moomoogrange.github.io/ecolivestock-grazing-lecture-2026-12-24/
+- 원고 페이지: https://moomoogrange.github.io/ecolivestock-grazing-lecture-2026-12-24/script.html
 - 만들기: `python3 src/build.py` (내용은 `src/slides.py`, 디자인·움직임은 `src/deck.css`·`src/deck.js`, 12-21 강원 강의 엔진을 옮겨 씀)
 
 문서 정본(받은 문서, 원고 첫 판 content.py, 제출본 PDF·HTML)은 iCloud
