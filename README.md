@@ -1,11 +1,33 @@
 # 초지에서 우유까지 — 방목생태축산 사례발표 (2026-12-24)
 
-(사)친환경축산협회 방목생태축산 교육 및 토론회 사례발표 화면. aT센터 3층 세계로룸, 11:10~12:00.
+(사)친환경축산협회 방목생태축산 교육 및 토론회 사례발표 화면. aT센터, 2026-12-24.
+무무목장 대표 박요셉(한국초지협회 사무총장).
 
 - 발표 화면: https://moomoogrange.github.io/ecolivestock-grazing-lecture-2026-12-24/
-- 원고 페이지: https://moomoogrange.github.io/ecolivestock-grazing-lecture-2026-12-24/script.html
-- 만들기: `python3 src/build.py` (내용은 `src/slides.py`, 디자인·움직임은 `src/deck.css`·`src/deck.js`, 12-21 강원 강의 엔진을 옮겨 씀)
+- 넘기기: → ← 또는 스페이스, 화면 오른쪽·왼쪽 클릭. F 전체화면, N 원고, P 인쇄.
+- 주소 끝에 `#20`처럼 장 번호를 붙이면 그 장에서 시작한다.
 
-문서 정본(받은 문서, 원고 첫 판 content.py, 제출본 PDF·HTML)은 iCloud
-`Documents/80-89 개인·가족·대외/87 대외·지역/87.06 강의·특강/2026-12-24 친환경축산협회 방목생태축산 사례발표/`
-에 둔다. 이 저장소에는 화면 코드와 사본만 둔다.
+## 들어 있는 것
+
+- `index.html` — 42장 발표 화면 한 파일. 글꼴·사진·타일 그림이 파일 안에 들어 있다.
+- `assets/dairy-animation.mp4` — 유가공 체험시설 장의 3D 설계 애니메이션(37.7초, 소리 없음). 그 장에 들어오면 처음부터 재생하고 나가면 멈춘다.
+
+## 만드는 법
+
+이 저장소의 파일은 손으로 고치지 않는다. 정본은 iCloud에 있다.
+
+`Documents/80-89 개인·가족·대외/87 대외·지역/87.06 강의·특강/2026-12-24 친환경축산협회 방목생태축산 사례발표/3_원고/`
+
+- 화면 글: `content_기고문발표.py`
+- 말할 원고와 표: `2026-12-24_자료집_기고문.md` (빌드할 때 그대로 읽음)
+- 사진·영상: `사진/`
+- 만들기: `build_html_기고문.py`
+
+```
+cd ".../3_원고"
+python3 build_html_기고문.py                       # 3_원고/2026-12-24_초지에서우유까지_발표.html
+python3 build_html_기고문.py --web ~/Projects/moomoogrange/ecolivestock-grazing-lecture-2026-12-24
+                                                   # 이 저장소의 index.html 과 assets/ 영상
+```
+
+협회 제출본 PDF는 iCloud `5_제출본/`에 따로 있다.
